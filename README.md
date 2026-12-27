@@ -8,15 +8,15 @@ You need a [Wellness Project account](https://wellnessproject.ai), Home Assistan
 
 ## Install
 
-1. [Open this repository in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=turnnoblindeye&repository=home-assistant-wellness-project&category=integration) and choose **Download**. If HACS asks, add the repository as an **Integration**.
-2. Restart Home Assistant.
-3. Go to **Settings → Devices & services → Add integration** and search for **Wellness Project**.
+1. As a Home Assistant administrator, [open Wellness Project in the Marketplace](https://my.home-assistant.io/redirect/marketplace_repository/?owner=turnnoblindeye&repository=home-assistant-wellness-project&category=integration). Connect GitHub if prompted to add the custom repository.
+2. Select **Install** and confirm the version. Restart Home Assistant if prompted.
+3. Start setup when it opens. You can also go to **Settings → Devices & services → Add integration** and search for **Wellness Project**.
 4. Sign in on Wellness Project and approve read-only access. Home Assistant registers automatically and refreshes its credentials. You do not need an API key.
 5. Open the Wellness Project service in Home Assistant and press **Refresh steps**. Add the sensors and button to your dashboard.
 
-To add the repository yourself, open **HACS → ⋮ → Custom repositories**, paste `https://github.com/turnnoblindeye/home-assistant-wellness-project`, select **Integration** and choose **Add**. Then download Wellness Project and continue from step 2.
+To add the repository yourself, open **Settings → Marketplace → Add from link**, paste `https://github.com/turnnoblindeye/home-assistant-wellness-project` and choose **Add**. If asked for a type, select **Integration**. Open Wellness Project and continue from step 2.
 
-For a manual install, download the [latest release](https://github.com/turnnoblindeye/home-assistant-wellness-project/releases/latest), copy the entire `custom_components/wellness_project` directory to `config/custom_components/wellness_project`, and continue from step 2.
+For a manual install, download the source archive from the [latest release](https://github.com/turnnoblindeye/home-assistant-wellness-project/releases/latest), copy the entire `custom_components/wellness_project` directory to `config/custom_components/wellness_project`, restart Home Assistant and continue from step 3.
 
 ## Read the sensors
 
