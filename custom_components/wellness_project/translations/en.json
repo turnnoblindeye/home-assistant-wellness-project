@@ -1,0 +1,29 @@
+{
+  "config": {
+    "abort": {
+      "callback_required": "Enable My Home Assistant or open Home Assistant over HTTPS, then try again.",
+      "cannot_connect": "Could not register with Wellness Project. Check your internet connection and try again.",
+      "reauth_successful": "Wellness Project is connected again."
+    },
+    "step": {
+      "reauth_confirm": {
+        "title": "Reconnect Wellness Project",
+        "description": "Sign in to the same Wellness Project account to keep your step history together."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "refresh_steps": { "name": "Refresh steps" }
+    },
+    "sensor": {
+      "goal": { "name": "Daily step goal" },
+      "steps": { "name": "Daily steps" }
+    }
+  },
+  "exceptions": {
+    "refresh_failed": {
+      "message": "Could not refresh steps. Check your connection, sign-in and daily analysis allowance."
+    }
+  }
+}

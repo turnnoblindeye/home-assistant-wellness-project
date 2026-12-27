@@ -1,0 +1,11 @@
+{
+  "entity": {
+    "button": {
+      "refresh_steps": { "default": "mdi:refresh" }
+    },
+    "sensor": {
+      "goal": { "default": "mdi:target" },
+      "steps": { "default": "mdi:walk" }
+    }
+  }
+}
