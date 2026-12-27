@@ -104,7 +104,7 @@ class WellnessProjectTests(IsolatedAsyncioTestCase):
     async def test_invalid_registration_and_insecure_callback(self):
         self.http.post.return_value = response({})
         self.assertEqual((await self.flow.async_step_user())["reason"], "cannot_connect")
-        self.hass.config.components.discard("my")
+        self.hass.config.components.remove("my")
         self.assertEqual((await self.flow.async_step_user())["reason"], "callback_required")
         self.http.post.assert_called_once()
 
@@ -119,6 +119,7 @@ class WellnessProjectTests(IsolatedAsyncioTestCase):
             options={},
             discovery_keys=MappingProxyType({}),
             unique_id=None,
+            subentries_data=None,
         )
         manager = self.hass.config_entries
         manager.async_forward_entry_setups = AsyncMock()
